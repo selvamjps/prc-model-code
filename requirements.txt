@@ -1,0 +1,14 @@
+javalang
+tree_sitter
+tree-sitter-language-pack
+torch
+torch_geometric
+transformers
+numpy
+scikit-learn
+matplotlib
+pyngrok
+uvicorn
+fastapi
+nest_asyncio
+pydantic
